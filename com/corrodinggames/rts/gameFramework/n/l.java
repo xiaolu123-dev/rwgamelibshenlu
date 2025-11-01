@@ -1,0 +1,12 @@
+package com.corrodinggames.rts.gameFramework.n;
+
+/* loaded from: game-lib.jar:com/corrodinggames/rts/gameFramework/n/l.class */
+enum l {
+    none,
+    allUnitsAndBuildings,
+    allBuildings,
+    mainBuildings,
+    commandCenter,
+    noConstructionOrTech,
+    requiredObjectives
+}
